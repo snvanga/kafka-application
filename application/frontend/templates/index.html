@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Kafka 3-Tier Application</title>
+</head>
+
+<body>
+
+    <h1>Kafka 3-Tier Application</h1>
+
+    <form action="/submit" method="POST">
+
+        <!-- Username -->
+        <label>Username</label>
+
+        <br>
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter your username"
+            required
+        >
+
+        <br><br>
+
+
+        <!-- Customer Email -->
+        <label>Email</label>
+
+        <br>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <br><br>
+
+
+        <!-- Message -->
+        <label>Message</label>
+
+        <br>
+
+        <input
+            type="text"
+            name="message"
+            placeholder="Enter your message"
+            required
+        >
+
+        <br><br>
+
+
+        <!-- Submit Button -->
+        <button type="submit">
+            Send to Kafka
+        </button>
+
+    </form>
+
+</body>
+
+</html>
